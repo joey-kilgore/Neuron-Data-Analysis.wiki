@@ -11,7 +11,7 @@ Working with R in Linux is relatively simple to do straight from the command lin
 sudo apt install r-base
 ```
 ---
-# Fixing error when trying to run  
+# Fixing errors when trying to run  
 Likely when you try and run the application, you will come across some errors. Initial data is loaded from a hard coded folder. You should change this in the 'app.R' file, and set it to somewhere that actually has data generated from the [Nerve-Block-Modeling repository](https://github.com/joey-kilgore/Nerve-Block-Modeling). (there is some sample data you can [download](https://github.com/joey-kilgore/Nerve-Block-Modeling/tree/master/Data/Test%20AP)  
 You may also have errors loading various libraries. In which case you should run the following command within R:  
 ```R
